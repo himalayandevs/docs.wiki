@@ -1,1 +1,1 @@
-## Getting Started with HimalayanDevs
+Getting Started with the community
